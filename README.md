@@ -26,8 +26,6 @@ To transform financial data into meaningful insights through interactive dashboa
 
 ## Dashboard Preview
 
-![Finance KPI Dashboard]
-(finance-dashboard.png)
-
+![Finance KPI Dashboard](finance-dashboard.png)
 ## Conclusion
 This project demonstrates practical skills in Excel, data analysis, dashboard development, and data visualization.
