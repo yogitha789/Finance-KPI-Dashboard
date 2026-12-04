@@ -24,5 +24,10 @@ An interactive Finance KPI Dashboard developed using Microsoft Excel to analyze 
 ## Objective
 To transform financial data into meaningful insights through interactive dashboards, helping users monitor performance and support data-driven decision-making.
 
+## Dashboard Preview
+
+![Finance KPI Dashboard]
+(finance-dashboard.png)
+
 ## Conclusion
 This project demonstrates practical skills in Excel, data analysis, dashboard development, and data visualization.
